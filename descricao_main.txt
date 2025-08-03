@@ -1,0 +1,13 @@
+
+Este é um arquivo de texto explicativo sobre o código principal.  
+O arquivo `main.py` contém a estrutura do aplicativo feito com Streamlit, incluindo:
+
+- Layout com colunas, imagens e informações de eventos
+- Formulário interativo com coleta de dados
+- Envio automático por e-mail com planilha anexa (via SMTP)
+
+Certifique-se de:
+- Ter uma senha de aplicativo do Gmail (vá em https://myaccount.google.com/apppasswords)
+- Substituir seu e-mail e senha corretamente nas variáveis do código
+
+Este app é um recurso para envolver e conectar jovens por meio de tecnologia e fé.
